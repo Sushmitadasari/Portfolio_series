@@ -7,18 +7,18 @@
 export type Palette = { from: string; via: string; to: string; accent: string };
 
 export const profile = {
-  fullName: 'Dasari Venkata Ratna Sri Sushmita',
-  displayName: 'Sushmita Dasari',
-  firstName: 'SUSHMITA',
+  fullName: 'Mir Santu',
+  displayName: 'Mir Santu',
+  firstName: 'Mir',
   seriesTag: 'THE SERIES',
   /** Fictional studio card shown at the very start of the opening sequence. */
   originalLabel: 'A DASARI ORIGINAL',
-  role: 'Full-Stack Developer',
-  tagline: ['Full-Stack Developer', 'AI / ML', 'Java'],
+  role: 'Operations Manager',
+  tagline: ['F&B service', 'AI / ML', 'Java'],
   intro:
     'A B.Tech Artificial Intelligence & Machine Learning student (CGPA 9.10) and full-stack developer building AI-powered platforms, payment systems and multi-tenant SaaS with Java, Python, React, Node.js and Docker.',
-  location: 'Surampalem, Andhra Pradesh',
-  email: 'sushmitadasari17@gmail.com',
+  location: 'Banjara hills, Andhra Pradesh',
+  email: 'Mirsantu786@gmail.com',
   links: {
     linkedin: 'https://www.linkedin.com/in/sushmita-dasari-227a40284/',
     github: 'https://github.com/Sushmitadasari',
@@ -34,10 +34,10 @@ export const profile = {
 
 export const education = [
   {
-    school: 'Aditya Engineering College',
-    place: 'Surampalem',
-    degree: 'Bachelor of Technology — Artificial Intelligence and Machine Learning',
-    period: 'October 2023 – Present',
+    school: 'Raj khamar high school',
+    place: 'Kolkata',
+    degree: 'Higher secndary',
+    period: 'October 2014',
     score: 'CGPA 9.10',
   },
   {
